@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sato Hiroshi - Web Designer & Developer (2025)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header glass-panel">
+        <div class="container header-inner">
+            <div class="logo"><a href="#home">Hiroshi S.</a></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">☰</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                 <div class="hero-photo-placeholder"></div> <h1>佐藤 浩 (Sato Hiroshi)</h1>
+                <p class="subtitle">Web Designer & Frontend Developer</p>
+                <p>創造直觀、美觀且具影響力的數位體驗。</p>
+                <a href="#portfolio" class="btn clay-button primary">查看我的作品集</a>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="section-title"><span>ABOUT ME</span>關於我</h2>
+                <div class="about-content">
+                    <p>你好！我是佐藤浩，一位熱衷於網頁設計與前端開發的創作者。我專注於將使用者需求轉化為流暢且富有吸引力的介面，並相信好的設計能夠解決問題並帶來價值。</p>
+                    <p>擁有超過 5 年的業界經驗，擅長使用現代化的技術棧（HTML, CSS, JavaScript, React 等），並持續學習最新的設計趨勢與開發工具。我重視細節、使用者體驗和程式碼的品質。</p>
+                    <div class="skills">
+                        <h3>我的技能</h3>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Frontend Development</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">CSS Grid & Flexbox</span>
+                        <span class="skill-tag">Web Accessibility</span>
+                        <span class="skill-tag">Prototyping</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="portfolio">
+            <div class="container">
+                <h2 class="section-title"><span>PORTFOLIO</span>精選作品</h2>
+                <div class="bento-grid">
+                    <div class="bento-item glass-panel card-large">
+                        <img src="https://via.placeholder.com/600x400/a0c4ff/ffffff?text=Project+1+Large" alt="Project 1">
+                        <h3>專案名稱一 (網頁設計)</h3>
+                        <p>為 XYZ 公司設計的全新企業形象網站，注重品牌故事與使用者互動。</p>
+                        <a href="#" class="view-link">查看詳情 →</a>
+                    </div>
+                    <div class="bento-item glass-panel">
+                         <img src="https://via.placeholder.com/300x200/b39ddb/ffffff?text=Project+2" alt="Project 2">
+                        <h3>專案名稱二 (前端開發)</h3>
+                        <p>使用 React 開發的互動式數據儀表板。</p>
+                        <a href="#" class="view-link">查看詳情 →</a>
+                    </div>
+                     <div class="bento-item glass-panel">
+                         <img src="https://via.placeholder.com/300x200/f8bbd0/ffffff?text=Project+3" alt="Project 3">
+                        <h3>專案名稱三 (UI Kit)</h3>
+                        <p>為設計系統建立的 UI 元件庫。</p>
+                         <a href="#" class="view-link">查看詳情 →</a>
+                    </div>
+                     <div class="bento-item glass-panel card-tall">
+                        <img src="https://via.placeholder.com/300x400/c5e1a5/ffffff?text=Project+4+Tall" alt="Project 4">
+                        <h3>專案名稱四 (行動應用 UI)</h3>
+                        <p>設計一款注重易用性的健康管理 App 介面。</p>
+                        <a href="#" class="view-link">查看詳情 →</a>
+                    </div>
+                    <div class="bento-item glass-panel">
+                         <img src="https://via.placeholder.com/300x200/fff59d/ffffff?text=Project+5" alt="Project 5">
+                        <h3>專案名稱五 (個人專案)</h3>
+                        <p>一個探索 CSS 新特性的實驗性網站。</p>
+                        <a href="#" class="view-link">查看詳情 →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container contact-container">
+                <h2 class="section-title"><span>CONTACT</span>聯絡我</h2>
+                <p class="contact-intro">對我的作品感興趣或有合作意向？<br>歡迎透過以下方式與我聯繫，期待與您的交流！</p>
+                <form action="#" method="POST" class="contact-form">
+                    <div>
+                        <label for="contact_name">姓名 *</label>
+                        <input type="text" id="contact_name" name="name" required>
+                    </div>
+                    <div>
+                        <label for="contact_email">電子郵件 *</label>
+                        <input type="email" id="contact_email" name="email" required>
+                    </div>
+                    <div>
+                        <label for="contact_message">訊息 *</label>
+                        <textarea id="contact_message" name="message" required></textarea>
+                    </div>
+                    <div style="text-align: center;">
+                        <button type="submit" class="btn clay-button primary">發送訊息</button>
+                    </div>
+                </form>
+                <div class="social-links">
+                    <a href="#" title="LinkedIn">LI</a> <a href="#" title="GitHub">GH</a> <a href="#" title="Behance">BE</a> </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 Sato Hiroshi. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
